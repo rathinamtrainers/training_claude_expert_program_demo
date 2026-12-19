@@ -9,8 +9,10 @@ Pre-auth Desk Project.
 It holds three things: the working prompt, the one-line version it replaced, and the log
 of every change with the gap each one closed.
 
-Surface: claude.ai, plain chat, memory off for the chat, web search off.
-Model: Sonnet 5.5, the same for every run in the log.
+Surface: claude.ai, plain chat, memory off for the chat, no project selected. (There is no
+longer a web search switch in the + menu; leave Research alone.)
+Model: Sonnet 5.5 at Medium effort, the same for every run in the log.
+Run on 19 Dec 2026.
 Built on: bundle PA-0412. Tested untuned on: bundle PA-0419.
 
 ---
@@ -77,17 +79,17 @@ lesson, from what the real output did. A run that made things worse stays in the
 
 | Run | The one change | The gap it was meant to close | What actually happened | Kept? |
 |---|---|---|---|---|
-| v0 | The one-line prompt, bundle only | Baseline | | |
-| v1 | Named the reader, her expertise and the decision she makes; a one-sentence role | Ambiguous instruction: "summarise" for whom, for what | | |
-| v2 | Attached the policy extract and the document schedule, labelled each file, said why speed matters | Missing context: Claude cannot know the policy or Kaveri's required documents | | |
-| v3 | Replaced "summarise" with four numbered tasks, each needing an answer | Wrong strategy: the job is extraction and checking, not a prose summary | | |
-| v4 | Added four rules, each with its reason: source only, quote the clause, do not trust the enclosure list, never recommend | Absent constraints | | |
-| v4b | Added "be as comprehensive and thorough as you can" | None. A change that sounds helpful, tried to see what it does | | |
-| v5 | Built from the best earlier run, not from v4b. Fixed headings in a fixed order, one page, the desk's vocabulary | Format and vocabulary left open | | |
+| v0 | The one-line prompt, bundle only | Baseline | Reads well, unusable. No clause, no document schedule check, never says what she decides. **Invented nothing**: said the policy was absent and listed what it could not check. ~5 questions left. | Baseline |
+| v1 | Named the reader, her expertise and the decision she makes; a one-sentence role | Ambiguous instruction: "summarise" for whom, for what | Row 5 closed: the action is in the first line. Clinical detail shrank. **Two rows regressed**: it decided for her, and it quoted an NPPA implant ceiling it had not verified. Still no clause, as expected. | Kept |
+| v2 | Attached the policy extract and the document schedule, labelled each file, said why speed matters | Missing context: Claude cannot know the policy or Kaveri's required documents | **Four rows closed at once**: clause numbers, the admissible table, G3/JR-a/JR-c by code, and the invented NPPA line vanished with no rule written. Arithmetic correct. | Kept |
+| v3 | Replaced "summarise" with four numbered tasks, each needing an answer | Wrong strategy: the job is extraction and checking, not a prose summary | Same facts, same arithmetic. Nothing could stay vague: G4 went from "present" to present but incomplete, because the schedule asks for a date and the notes give a month. Thought for 37s. Longer again. | Kept |
+| v4 | Added four rules, each with its reason: source only, quote the clause, do not trust the enclosure list, never recommend | Absent constraints | **Rows 1-7 all pass.** Stopped recommending; said "not in the material" six times; JR-a now missing because the schedule requires it, not because the hospital listed it. Found the 4.2/4.3 overlap rule and the nursing 3.1-vs-3.2 conflict. Longer still. | Kept |
+| v4b | Added "be as comprehensive and thorough as you can" | None. A change that sounds helpful, tried to see what it does | Did **not** invent or drop constraints: the silences went up from six to nine. It **buried the lead**. The 4.2 question, the one fact that decides the case, went from the only MO item to one of four, beside padding that changes nothing. | **Rejected** |
+| v5 | Built from the best earlier run, not from v4b. Fixed headings in a fixed order, one page, the desk's vocabulary | Format and vocabulary left open | **All eight rows pass.** DECISION NEEDED first, five headings in order, about a page, the desk's words. The 4.2 question is back at the top. The one-page rule did **not** squeeze out NOT IN THE MATERIAL, which kept five entries. | Kept |
 | PA-0419 | v5 unchanged, on a bundle it was not tuned on | Is it describing the job, or memorising one case? | | |
 
-**Closest earlier run before v5:** ____ (the run v5 was built from, read from this log)
+**Closest earlier run before v5:** **v4** (read from this log: v4 passed rows 1-7; v4b passed the same rows but buried what mattered, so it was rejected rather than patched)
 
-**Follow-up questions the nurse still has after v5, on PA-0412:** ____
+**Follow-up questions the nurse still has after v5, on PA-0412:** **0.** Everything still open is listed under NOT IN THE MATERIAL as something only the desk or KaveriCore can settle, which is a handover rather than a gap. v0 left about five.
 
 **Follow-up questions the nurse still has after v5, on PA-0419:** ____
