@@ -17,9 +17,13 @@ With a real bundle, the data question comes before the prompt, and that is lesso
 
 | File | What it is |
 |---|---|
-| `data/PA-0412_bundle.md` | The pre-authorisation bundle the four demos work on. |
-| `data/nurse_check.md` | What the nurse has to be able to see. You judge each answer against it. |
-| `data/prompt_v0_one_line.txt` | The one-line prompt demo 1 starts from. |
+| `data/PA-0412_bundle.md` | The pre-authorisation bundle the first three demos work on. |
+| `data/PA-0419_bundle.md` | A second bundle, used once at the end. The prompt is never tuned on it. |
+| `data/nilgiri_family_health_shield_extract.md` | The policy wording. Attached from run v2 onwards. |
+| `data/kaveri_document_schedule.md` | What Kaveri requires before a decision. Attached from run v2 onwards. |
+| `data/nurse_check.md` | What the nurse has to be able to see. **Every run is judged against this**, never against the run before it. |
+| `prompts/prompt_v0_one_line.txt` … `prompt_v5_…` | The prompt at each run, one change apart. `v4b` is the tempting change that makes it worse, kept on purpose. |
+| `preauth_summary.md` | What the lesson delivers: the saved prompt with its change log. You fill the log in as you go. |
 
 ## How the lesson runs
 
