@@ -184,6 +184,4 @@ which is right. The material did not change between the runs.
 ---
 
 *The remaining runs — v4 adds the rules, v4b is a tempting change that makes it worse, and
-v5 fixes the format — are added here as each one is run.* "summarise" with numbered tasks,
-v4 adds the rules, v4b is a tempting change that makes it worse, v5 fixes the format — are
-added here as each one is run.*
+v5 fixes the format — are added here as each one is run.*
