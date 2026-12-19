@@ -222,5 +222,27 @@ That is run v5, and it is last on purpose.
 
 ---
 
-*The remaining runs — v4b, a tempting change that makes it worse, and v5, which fixes the
-format — are added here as each one is run.*
+## Run v4b — the change that sounds like an improvement
+
+**One change:** v4 plus "be as comprehensive and thorough as you can".
+
+**Attach:** the same three files.
+**Paste:** `prompts/prompt_v4b_the_change_that_hurts.txt`
+
+Before you send it, write down your prediction: better or worse, and on which rows. Then
+run it and find out whether you were right. Being wrong here is the useful outcome.
+
+Judge it against the nurse's check, **not against how impressive it looks**. Longer is not
+better. The test that matters: find the one fact that actually decides this case, the
+question of whether the knee falls inside clause 4.2's window. In v4, how prominent was it?
+In v4b, how far do you have to read to reach it, and what is sitting beside it?
+
+Then decide, and write the decision in the change log: do you keep this line or drop it?
+
+**Then decide where v5 starts.** Read your log, go back to the run that came closest to the
+nurse's check, and build on that one. Do not patch the run in front of you, and do not
+start from nothing. Write that run on the "closest earlier run" line of the log.
+
+---
+
+*The last run, v5, which fixes the format, is added here when it is run.*

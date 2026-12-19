@@ -245,3 +245,42 @@ Four changes, four kinds of gap, in an order that was not arbitrary:
   deciding for her, and staying silent about its own silences.
 
 Every one of those is a line the prompt did not contain. None of them is a bigger model.
+
+---
+
+## Run v4b — the change that sounds like an improvement
+
+**One change:** v4 plus one line, "be as comprehensive and thorough as you can".
+
+**Attach** the same three files. **Prompt** `prompts/prompt_v4b_the_change_that_hurts.txt`.
+
+**What we expected, and what happened.** We expected row 7 to break, on the reasoning that
+"be thorough" pulls against "say when the material is silent", because reporting a silence
+is the opposite of being thorough. **It did not break.** The "not in the material"
+admissions went *up*, from six to about nine: the full policy schedule is absent, the
+proposal form is absent, whether she had knee symptoms at another provider is unknowable,
+and whether clause 6.2 restarts a fresh two hours or only the remainder is undefined.
+
+Row 6 held too. The title reads "No route recommended; that call is yours."
+
+**What got worse is row 8, and not merely in length.** Compare the MO referral section
+across the two runs. In v4 it had **one** entry: whether anything puts the knee inside
+4.2's 48-month window, which is the actual risk in this case, because if 4.2 applies the
+longer period governs and 36 months is not reached until 01-09-2027. In v4b that same
+question is **one of four**, beside the nursing line split, the implant invoice and the
+diabetes link. The most important fact in the file has been demoted to a quarter of a
+section.
+
+Beside it sits material that exists only to be thorough: the ICU limit is not engaged, no
+BMI appears anywhere, the health card's four fields match, the HbA1c was taken five days
+before receipt and thirteen before admission. None of it is wrong. None of it changes what
+the nurse does.
+
+**So the lesson of v4b is not what the sheet predicted.** "Be comprehensive" did not make a
+capable model invent things or drop its constraints. **It made it bury the lead.** Against
+a two-hour clock that is a real cost: the nurse's eye has further to travel to the one
+thing that decides the case.
+
+**Reject v4b.** v5 is built on v4, without this line. That is what the "closest earlier
+run" line in the change log is for: you go back to the run that came closest to the nurse's
+check, rather than patching the one in front of you.
