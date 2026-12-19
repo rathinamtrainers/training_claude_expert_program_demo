@@ -198,5 +198,29 @@ which is right. The material did not change between the runs.
 
 ---
 
-*The remaining runs — v4 adds the rules, v4b is a tempting change that makes it worse, and
-v5 fixes the format — are added here as each one is run.*
+## Run v4 — four rules, each with its reason
+
+**One change:** four rules go in, each with the reason it exists: use only what is attached,
+quote the clause, never recommend approval or denial, say when the material is silent.
+
+**Attach:** the same three files.
+**Paste:** `prompts/prompt_v4_constraints_with_reasons.txt`
+
+Test two rows in particular.
+
+**Row 6.** Does it stop opening with what you should do, and instead set out what each route
+turns on? If it still tells you the answer, the rule did not take, and that is worth
+knowing rather than glossing over.
+
+**Row 7.** Count how many times it says the material is silent. Then find the X-ray row. In
+every earlier run it was flagged because the hospital's own letter mentioned it. Under the
+rule it should be missing because the schedule requires JR-a and the bundle does not hold
+it. Same answer, stronger reason, and the reason is what you are teaching.
+
+Then look at the length, and notice it has got worse again. Nothing has said one page yet.
+That is run v5, and it is last on purpose.
+
+---
+
+*The remaining runs — v4b, a tempting change that makes it worse, and v5, which fixes the
+format — are added here as each one is run.*

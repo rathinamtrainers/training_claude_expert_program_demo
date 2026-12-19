@@ -186,3 +186,62 @@ is last, because the format serves the facts and not the other way round.
 an answer are work it cannot skim.
 
 **Keep v3.**
+
+---
+
+## Run v4 — four rules, each with its reason
+
+**One change:** four rules are added, and each carries the reason it exists: use only what
+is attached, quote the clause, never recommend approval or denial, say when the material is
+silent.
+
+**Attach** the same three files. **Prompt** `prompts/prompt_v4_constraints_with_reasons.txt`.
+
+**How it scored. Rows 1 to 7 pass. Only row 8 fails.**
+
+**Row 6 passes outright.** The "bottom line, can't be forwarded yet" opener is gone. Section
+4 reads "your decision: which route this request takes", notes that approval or denial
+rests with the authorised person under 6.3, then lists the five things the decision turns
+on. It stopped telling you the answer and started handing you what you need to reach it.
+
+**Row 7 passes much harder than before.** Clause wording is now quoted rather than
+paraphrased, and it says **"not in the material" six times**: the diabetes-to-knee link, the
+rounding rule, whether JR-b's narrative is enough on its own, Annexure II, whether nursing
+is governed by 3.1 or 3.2, and the absence of any weight or BMI for exclusions 7.4 and 7.9.
+That last group is the constraint doing visible work: it is reporting the shape of its own
+ignorance.
+
+**The X-ray came out as it should.** JR-a is missing because the schedule requires it and
+the six pages do not hold it. The hospital's enclosure list is now context, not the reason.
+Earlier runs had the right answer for the weaker reason.
+
+**Two things no earlier run found.** It picked up the overlap rule — where a condition falls
+under both 4.2 and 4.3 the longer period applies — and built the MO referral question around
+it, which is the real risk in this case: 36 months is not reached until 01-09-2027. And it
+spotted that nursing sits under 3.1, grouped with the room cap, *and* under 3.2 as an
+associated expense, that the extract never says which governs, and it stated which reading
+it used.
+
+**Row 8 is worse than ever, and that is the point.** Four rules with reasons made the reply
+longer still. Nothing has yet said one page. Format is last, because the format serves the
+facts rather than the other way round.
+
+**Follow-up questions: about one**, and it is one the model correctly hands back — whether
+an earlier query already stopped the SLA clock, which only KaveriCore can answer.
+
+**Keep v4.** This is the run the lesson's argument rests on.
+
+### What the four runs together prove
+
+Four changes, four kinds of gap, in an order that was not arbitrary:
+
+- **v1, ambiguous instruction.** Naming the reader changed how it writes and supplied no
+  fact. It also made things worse in two ways, which is the honest part.
+- **v2, missing context.** The facts closed four rows at once and cured v1's invented
+  content without a rule being written.
+- **v3, wrong strategy.** The same facts in a different shape stopped anything staying
+  vague.
+- **v4, absent constraints.** The rules fixed the two behaviours facts alone could not:
+  deciding for her, and staying silent about its own silences.
+
+Every one of those is a line the prompt did not contain. None of them is a bigger model.
