@@ -1,41 +1,40 @@
-# Lesson 1 — Asking well
+# Lesson 1 — Claude's surfaces, the papers, and a prompt that is fit for its reader
 
-Everything you need to practise this week.
+Everything you need to follow this lesson and to practise it afterwards.
+
+Lesson 1 is taught against use case 1, **briefing Claude on one pre-authorisation
+bundle**. Four demos build it, one after another, and together they produce the saved
+prompt the use case delivers.
+
+Every demo is done in **claude.ai**, in the browser. There is nothing to install and no
+code to write. Use **Sonnet 5.5**, and keep the same model for all four runs: a model
+change is a change too.
+
+All the data here is **invented**. Every member, hospital, policy and amount is made up.
+With a real bundle, the data question comes before the prompt, and that is lesson 13.
+
+## The files
 
 | File | What it is |
 |---|---|
-| `try_it_yourself.md` | **Start here.** Every demo from the session, written so you can do it. |
-| `lab_guide.md` | Then this. 10 exercises on your own real work. |
-| `concepts.md` | Everything explained in the session, written out. For looking things up. |
-| `prompts_used.md` | Just the prompts, with no commentary, for copying. |
-| `data/customer_feedback.csv` | 40 customer comments, for the exercise on cutting a big job into steps. |
-| `data/monthly_costs.csv` | 6 months of costs with units and unit price, for the analysis exercise. |
-| `data/hard_reasoning_task.md` | A scheduling puzzle with exactly one valid answer. |
-| `data/last_week_status_report.md` | A sample weekly report, for building a Project. |
-| `data/delivery_plan_reference.md` | The plan that report is written against. Upload both together. |
+| `data/PA-0412_bundle.md` | The pre-authorisation bundle the four demos work on. |
+| `data/nurse_check.md` | What the nurse has to be able to see. You judge each answer against it. |
+| `data/prompt_v0_one_line.txt` | The one-line prompt demo 1 starts from. |
 
-## How to use these
+## How the lesson runs
 
-**Paste the contents, do not attach the file.** You will see more of what is happening,
-and it puts the material above your instruction, which is the ordering that works.
+1. The one-line prompt on PA-0412. It reads well, and a nurse still cannot act on it. You
+   name each shortfall as a gap in the prompt.
+2. The prompt rebuilt, one change per run, including a tempting change that makes it
+   worse and the revert that follows.
+3. Four answers to one unchanged prompt: when to press Retry, and when the same weakness
+   twice means a real cause.
+4. The finished prompt on a bundle it was never tuned on, judged by how many questions
+   the nurse still has to ask.
 
-**Use your own real work wherever you can.** Every exercise in the lab guide is written so
-a made-up example will technically work and teach you much less. These files exist so you
-are never blocked, not because they are better than your own data.
+## Still to come
 
-## The order
-
-**`try_it_yourself.md` first.** It replays what you watched, so the session sticks.
-
-**`lab_guide.md` second.** Same ideas on your own work, which is where the habit forms.
-
-**If you only do one thing:** build a real Project for work that comes back every week.
-It is number 3 on both lists, and it is the one that changes a working week rather than a
-single afternoon.
-
-## Stuck?
-
-Message me. That is lab assistance: I will get you moving again. I will not re-teach the
-concept, because the recording does that better than I can at 11 at night.
-
-Bring to the next session: one question the recording did not answer.
+`try_it_yourself.md`, `prompts_used.md` and `concepts.md` are written as the lesson is
+run, so they say what actually happened rather than what was planned. The earlier versions
+of those files described an older shape of this course and were removed on 19 Dec 2026
+rather than left to mislead; they are still in this repository's history.
