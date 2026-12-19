@@ -317,3 +317,40 @@ as something only the desk or KaveriCore can settle.
 
 `preauth_summary.md` now holds the working prompt and the full change log, with what each
 run really did. That file is what use case 1 delivers.
+
+---
+
+## Demo 3 — retry before rewriting
+
+**No change at all.** The v5 prompt, the same three files, run four times in four new chats.
+Same model, same effort. The question is how much an answer varies when nothing varies.
+
+**Stable in all four runs:** the same three documents missing (G3, JR-a, JR-c); the same
+figures to the rupee (₹3,10,833 admissible, ₹31,083 co-payment, ₹2,79,750 payable, ₹83,750
+with the patient); the 4.2 waiting-period question raised; the decision left with the
+nurse; clauses quoted; and a NOT IN THE MATERIAL section carrying Annexure II.
+
+Wording, ordering and length differed every time. **That is not a finding.** Say so before
+anyone starts comparing two runs word by word.
+
+**Two things moved, and they mean opposite things.**
+
+**The nursing conflict — whether 3.1's daily cap or 3.2's proportion governs the nursing
+line — appeared in runs 1, 3 and 4 and was missing from run 2.** One absence in four is
+noise. If run 2 had been the only run, **Retry** was the right answer, and it would have
+come back. Rewriting the prompt there would have been work done against a coin toss.
+
+**G4 is the real catch.** The consultation notes are flagged as present but short of a full
+first-consultation date in **run 4 alone**. One appearance in four means three runs lost
+something v3 had surfaced clearly. That is not noise. **It is a cause, and it is in the
+prompt.** v5 asks for "every document that is missing". G4 is not missing. It is present
+and incomplete, and the prompt has no words for that state, so whether it appears at all is
+left to chance.
+
+**That is what four identical runs buy you.** A single run cannot tell the difference
+between a model having an off moment and a prompt with a hole in it. The rule that follows:
+**one odd answer means press Retry; the same weakness twice means stop and find the cause.**
+
+**What it earns the prompt:** a sixth version would ask for documents that are missing *or*
+present but incomplete. The lesson stops at v5, but the gap is real and the log should say
+so.

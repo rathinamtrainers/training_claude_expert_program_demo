@@ -273,5 +273,34 @@ this use case delivers.
 
 ---
 
-*Demo 3 (retry before rewriting) and demo 4 (the second bundle) are added here as they are
-run.*
+## Demo 3 — retry before rewriting
+
+**No change at all.** Run the v5 prompt four times, in four new chats, with the same three
+files, the same model and the same effort.
+
+**Attach:** the same three files, every time.
+**Paste:** `prompts/prompt_v5_format_and_vocabulary.txt`, unchanged.
+
+Run all four before you judge any of them. Judging run two on its own is the exact habit
+this demo exists to break.
+
+Then lay the four side by side and ask three questions.
+
+**What never moved?** Note the figures, the missing documents and the coverage questions
+that are identical in all four. That is the answer you can rely on.
+
+**What moved but does not matter?** Wording, ordering, length. Every run differs. Do not
+let anyone compare two runs word by word.
+
+**What moved and does matter?** Look for a point of substance that is in some runs and not
+others, and count how many. One absence in four is noise: **press Retry**. A weakness in
+two or more is a cause in the prompt: **stop and fix the prompt**, because Retry will only
+buy you another coin toss.
+
+Write what you find in the change log. When we ran it, one real gap turned up this way, and
+only this way: a document that is *present but incomplete* has no place in a prompt that
+asks for everything *missing*, so whether it was reported at all came down to luck.
+
+---
+
+*Demo 4, the second bundle, is added here when it is run.*
