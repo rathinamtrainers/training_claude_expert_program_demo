@@ -57,8 +57,23 @@ Copy-Item "$env:RTC_DEMO\lesson_01\data\PA-0412_bundle.md","$env:RTC_DEMO\lesson
 
 ### Step 3 — Read the nurse's check before you run anything
 
-Open `data/nurse_check.md` and read its eight lines. This is what every run is judged
+Open `data/nurse_check.md` and read its eight rows. This is what every run is judged
 against, and you decide it **before** the first output, not after.
+
+Those eight rows are referred to throughout as "line 1", "line 6" and so on. They are rows
+of the check sheet, **not** lines of Claude's reply. In short, can the nurse see:
+
+1. the procedure, hospital, member and admission date;
+2. what it will cost, and what the policy will actually pay;
+3. the clause behind each point of cover, with its number;
+4. which documents are missing against Kaveri's schedule;
+5. what she has to decide: forward, query the hospital, or refer to a doctor;
+6. that the decision is left to **her**, with no wording leaning to approve or deny;
+7. nothing stated that is not in the material;
+8. all of it on one page, in the desk's own words.
+
+Keep the sheet open beside the browser. Marking a run from memory is how a run gets marked
+generously.
 
 Judge each run against this sheet, never against the run before it. That rule is the whole
 discipline of the lab: compared with the previous answer, almost anything looks like
