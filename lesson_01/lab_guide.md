@@ -245,4 +245,33 @@ start from nothing. Write that run on the "closest earlier run" line of the log.
 
 ---
 
-*The last run, v5, which fixes the format, is added here when it is run.*
+## Run v5 — the format, last
+
+**One change:** fixed headings in a fixed order, one page, the desk's vocabulary. Built on
+**v4**, not on v4b.
+
+**Attach:** the same three files.
+**Paste:** `prompts/prompt_v5_format_and_vocabulary.txt`
+
+Check three things, in this order.
+
+**Is the decision the first line?** Your eye should land on what you have to choose before
+it lands on anything else.
+
+**Is the waiting-period question back near the top**, where v4b demoted it?
+
+**Did the admissions survive?** This is the one that matters. A one-page rule is exactly
+the instruction that could quietly delete "not in the material", and losing those lines
+would be a real loss wearing the clothes of tidiness. Count them.
+
+Then count the nurse's follow-up questions and write the number beside the one you wrote at
+v0. That comparison is the whole lesson in two numbers.
+
+Finally, finish `preauth_summary.md`: the working prompt, the change log with what each run
+really did, the closest earlier run before v5, and both question counts. That file is what
+this use case delivers.
+
+---
+
+*Demo 3 (retry before rewriting) and demo 4 (the second bundle) are added here as they are
+run.*

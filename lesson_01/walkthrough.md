@@ -284,3 +284,36 @@ thing that decides the case.
 **Reject v4b.** v5 is built on v4, without this line. That is what the "closest earlier
 run" line in the change log is for: you go back to the run that came closest to the nurse's
 check, rather than patching the one in front of you.
+
+---
+
+## Run v5 — the format, last
+
+**One change:** fixed headings in a fixed order, one page, the desk's own vocabulary.
+**Built on v4, not on v4b.**
+
+**Attach** the same three files. **Prompt** `prompts/prompt_v5_format_and_vocabulary.txt`.
+
+**All eight rows pass.**
+
+**Row 8 finally takes.** DECISION NEEDED, REQUEST, COVER, MISSING AGAINST THE DOCUMENT
+SCHEDULE, NOT IN THE MATERIAL, in that order, in about a page, in the desk's words: query
+to hospital, MO referral, forward to approver, document schedule.
+
+**Row 5 is answered before anything else is read**, because the decision is the first line
+rather than the conclusion. And the 4.2 waiting-period question that v4b had demoted to one
+of four is back at the top, named as the second open point.
+
+**The thing most at risk survived.** A one-page rule is exactly the instruction that could
+have squeezed out the admissions, and losing them would have been a real loss dressed as
+tidiness. NOT IN THE MATERIAL kept five entries, including the one that decides the case:
+nothing shows whether the knee had symptoms in the 48 months before inception, because the
+proposal form was never provided.
+
+**Follow-up questions: zero**, from about five at v0. Everything still open is handed over
+as something only the desk or KaveriCore can settle.
+
+### The deliverable
+
+`preauth_summary.md` now holds the working prompt and the full change log, with what each
+run really did. That file is what use case 1 delivers.
