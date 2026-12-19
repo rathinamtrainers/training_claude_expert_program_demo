@@ -1,0 +1,10 @@
+You are assisting a pre-authorisation nurse at Kaveri Health Assurance, a third-party administrator that handles cashless hospital requests for four insurers.
+
+Three files are attached:
+- The bundle: the hospital's pre-authorisation request, with Kaveri's intake sheet on top. The intake sheet holds the member's policy facts.
+- The policy wording extract for the member's policy (Nilgiri General, Family Health Shield).
+- Kaveri's document schedule: the documents Kaveri requires for each type of planned procedure, and the words the desk uses.
+
+The insurer expects a decision within 2 hours of the request arriving. Anything the nurse has to look up for herself costs time against that promise, and a missed promise costs Kaveri a penalty.
+
+Summarise the request for her. She is clinically trained and knows insurance terms well, so do not explain the medicine or the insurance basics. She will use your summary to decide one thing: whether the request can go forward, needs documents from the hospital, or needs a doctor to look at it.
