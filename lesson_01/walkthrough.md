@@ -95,3 +95,52 @@ two absent constraints are what run v4 adds, each with its reason.
 
 **Keep v1.** The gain is real, and the regressions are the argument for v4 rather than a
 reason to go back.
+
+---
+
+## Run v2 — attach the facts
+
+**One change:** the policy wording and Kaveri's document schedule are attached and labelled,
+and the prompt says why speed matters.
+
+**Attach** `data/PA-0412_bundle.md`, `data/nilgiri_family_health_shield_extract.md` and
+`data/kaveri_document_schedule.md`. **Prompt** `prompts/prompt_v2_context_attached.txt`.
+
+**What came back.** The query named, then the three missing documents by their schedule
+codes, then the documents that are present, the timing, the coverage with clause numbers,
+and a full admissible-amount table.
+
+**How it scored. Four lines flip at once.**
+
+**Line 2 passes.** What the policy pays is now there: ₹3,10,833 admissible, ₹31,083
+co-payment, ₹2,79,750 from the insurer, ₹83,750 borne by the patient. The arithmetic is
+right: the room limit is ₹5,000 against ₹7,500 asked, so the clause 3.2 proportion is two
+thirds, and it is applied to nursing, surgeon, anaesthetist and theatre and to nothing else.
+
+**Line 3 passes.** Every point of cover carries its clause: 4.3 for the waiting period, 4.2
+for the pre-inception trigger, 3.2 for the proportion, 3.3 for the hospital's duty, 5.1 for
+the co-payment.
+
+**Line 4 passes.** G3, JR-a and JR-c, named by their codes, which is the set the material
+really is missing. v0 and v1 could never have found G3: nothing but Kaveri's schedule says
+a government photo ID is required.
+
+**Line 7 passes, and this is the finding worth keeping.** The NPPA implant ceiling that v1
+reached for has gone. Given the real policy, it had no need to guess, and it now marks its
+own limits instead: "Annexure II isn't in the extract, so I couldn't check the ₹42,000."
+
+So the invented content in v1 was **not a missing rule. It was a symptom of the missing
+fact.** Supplying the fact cured it, before any constraint was written. That is worth
+sitting with, because the instinct is to answer a wrong statement with a rule telling the
+model not to make them.
+
+**Still failing:** it opens by deciding for you ("send a query to hospital, don't forward to
+approver yet"), and it is a long report rather than a one-page desk note. Those are exactly
+v4 and v5.
+
+**One more thing it did:** in-patient physiotherapy appears in neither list in clause 3.2,
+so it said so, left the figure unreduced, and told you what the total becomes if you read
+it the other way. A genuine ambiguity in the wording, handled in the open rather than
+hidden.
+
+**Keep v2.**

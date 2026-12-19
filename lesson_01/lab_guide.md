@@ -135,6 +135,31 @@ the run feels like an improvement.
 
 ---
 
-*The remaining runs — v2 attaches the facts, v3 replaces "summarise" with numbered tasks,
+## Run v2 — attach the facts
+
+**One change:** the policy wording and Kaveri's document schedule go in, labelled.
+
+**Attach:** all three files from your desktop.
+**Paste:** `prompts/prompt_v2_context_attached.txt`
+
+Before you judge anything else, do this: pick one clause number the reply quotes, open
+`data/nilgiri_family_health_shield_extract.md`, and check the words are really there. Do
+not take a clause on trust just because the file is attached now. That habit is the whole
+of line 7 of the nurse's check, and it is the only way you catch a confident sentence that
+is wrong.
+
+Then check the arithmetic yourself. If it applies a proportion to the room rent, work out
+one of the reduced lines by hand and see whether it agrees.
+
+Four lines of the check should move in this run. Mark them, and mark the two that do not,
+because those two are what v4 and v5 are for.
+
+Look for one thing in particular: in v1 it quoted an implant price ceiling it had not
+verified. Has that sentence gone? If it has, ask yourself why, because the answer is not
+"a rule stopped it".
+
+---
+
+*The remaining runs — v3 replaces "summarise" with numbered tasks,
 v4 adds the rules, v4b is a tempting change that makes it worse, v5 fixes the format — are
 added here as each one is run.*
