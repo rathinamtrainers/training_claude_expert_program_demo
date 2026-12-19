@@ -21,13 +21,29 @@ Clone this repository, or download it. Everything the lab needs is under `lesson
 git clone https://github.com/rathinamtrainers/training_claude_expert_program_demo.git
 ```
 
-### Step 2 — Put the three files you will attach on your desktop
+### Step 2 — Point RTC_DEMO at your clone
 
-You attach the bundle on its own for the first two runs, and all three from run v2 onwards.
-Having them on the desktop makes each run a drag rather than a hunt.
+Every command below uses `$env:RTC_DEMO`, so you set the path **once** and then paste the
+rest without editing anything. Put your own clone path in the command.
 
 ```
-Copy-Item "<where you cloned it>\lesson_01\data\PA-0412_bundle.md","<where you cloned it>\lesson_01\data\nilgiri_family_health_shield_extract.md","<where you cloned it>\lesson_01\data\kaveri_document_schedule.md" "$env:USERPROFILE\Desktop"
+[Environment]::SetEnvironmentVariable("RTC_DEMO","C:\training_claude_expert_program_demo","User"); $env:RTC_DEMO="C:\training_claude_expert_program_demo"
+```
+
+The first half saves it for every future terminal, the second half makes this terminal see
+it now. Check it worked before you go on, and expect your clone path back:
+
+```
+$env:RTC_DEMO
+```
+
+### Step 2b — Put the three files you will attach on your desktop
+
+You attach the bundle alone for the first two runs, and all three from v2 onwards. Having
+them on the desktop makes each run a drag rather than a hunt.
+
+```
+Copy-Item "$env:RTC_DEMO\lesson_01\data\PA-0412_bundle.md","$env:RTC_DEMO\lesson_01\data\nilgiri_family_health_shield_extract.md","$env:RTC_DEMO\lesson_01\data\kaveri_document_schedule.md" "$env:USERPROFILE\Desktop"
 ```
 
 ### Step 3 — Read the nurse's check before you run anything
@@ -60,7 +76,7 @@ Then: attach the files the run names, paste the prompt file unchanged, send.
 cannot say which change did what.
 
 ```
-Get-Content "<where you cloned it>\lesson_01\prompts\prompt_v0_one_line.txt" -Raw | Set-Clipboard
+Get-Content "$env:RTC_DEMO\lesson_01\prompts\prompt_v0_one_line.txt" -Raw | Set-Clipboard
 ```
 
 After every run, do three things: mark the eight lines of the nurse's check, name each
