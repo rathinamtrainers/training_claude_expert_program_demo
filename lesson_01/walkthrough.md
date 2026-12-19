@@ -144,3 +144,45 @@ it the other way. A genuine ambiguity in the wording, handled in the open rather
 hidden.
 
 **Keep v2.**
+
+---
+
+## Run v3 — four numbered tasks instead of "summarise"
+
+**One change:** "summarise" is replaced by four numbered tasks, each needing an answer:
+state the request, say what the policy allows for each point of cover, check the bundle
+against the document schedule, and say what the nurse decides and which facts it turns on.
+
+**Attach** the same three files. **Prompt** `prompts/prompt_v3_numbered_task.txt`.
+
+**What came back.** A bottom line, a timing flag, then four numbered sections.
+
+**How it scored.** The facts did not change and the arithmetic is identical to v2, to the
+rupee. **What changed is that nothing could stay vague.**
+
+Look at G4, the consultation notes. v2 marked that row present: the notes give 18 months of
+symptoms and a first consultation in June 2025. v3 marks it **present but incomplete**,
+because the schedule asks for a date and "June 2025" is a month. The distinction was in the
+material all along. Asking for "every document that is missing" as its own numbered answer
+is what dragged it out. JR-b went the same way: it now says plainly that it exists only as
+the doctor's account, with no separate records behind it.
+
+**Line 1 passes** for the first time. Section 1 states procedure, hospital, member,
+admission and cost in one place, because you asked for it as an answer in its own right.
+
+**Line 6 moves without arriving.** It still leads with "can't be forwarded to approver yet".
+But section 4 now sets out all three decisions, names the single fact the MO referral would
+turn on, and hands judgement back twice, including "both readings are yours to overrule".
+That is the difference between being told an answer and being given what you need to answer
+yourself.
+
+**Line 7 stays clean**, and it keeps marking its own limits: it cannot confirm the estimate's
+letterhead from the text.
+
+**Line 8 has not moved at all.** It is long, and longer than v2. That is deliberate: format
+is last, because the format serves the facts and not the other way round.
+
+**It also thought for longer** — 37 seconds, against a few for v2. Four tasks that each need
+an answer are work it cannot skim.
+
+**Keep v3.**

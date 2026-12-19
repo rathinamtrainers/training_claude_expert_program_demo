@@ -160,6 +160,30 @@ verified. Has that sentence gone? If it has, ask yourself why, because the answe
 
 ---
 
-*The remaining runs — v3 replaces "summarise" with numbered tasks,
+## Run v3 — four numbered tasks instead of "summarise"
+
+**One change:** "summarise" becomes four numbered tasks, each needing an answer.
+
+**Attach:** the same three files.
+**Paste:** `prompts/prompt_v3_numbered_task.txt`
+
+**The mistake almost everybody makes here.** You have a chat open with v2's answer in it,
+and the files are already attached to that message. Pasting v3 into it feels efficient.
+Do not. Claude would answer the four tasks with its own previous reply in front of it, and
+you would be measuring v2 and v3 together with no way to separate them. **New chat, attach
+the three files again, every time.** Check that three chips appear above the message box
+before you send.
+
+Read the answer under each of the four numbers rather than reading it as a whole, and ask
+which one is thinnest.
+
+Then do one comparison by hand: find the consultation notes row in v2's answer and in v3's.
+If one of them says "present" and the other says present but incomplete, work out why, and
+which is right. The material did not change between the runs.
+
+---
+
+*The remaining runs — v4 adds the rules, v4b is a tempting change that makes it worse, and
+v5 fixes the format — are added here as each one is run.* "summarise" with numbered tasks,
 v4 adds the rules, v4b is a tempting change that makes it worse, v5 fixes the format — are
 added here as each one is run.*
