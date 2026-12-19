@@ -1,0 +1,108 @@
+# Lesson 1 — lab guide
+
+Do this yourself, start to finish. Everything you need is in this repository, there is
+nothing to install, and no code is written at any point.
+
+You will take one weak prompt and rebuild it, changing **one thing per run**, until a
+pre-authorisation nurse can act on the output without asking you a single question.
+
+What came back when we ran it, and what each run proves, is in `walkthrough.md`. Read a
+step here, do it, then read that run there.
+
+---
+
+## Before you start
+
+### Step 1 — Get the files
+
+Clone this repository, or download it. Everything the lab needs is under `lesson_01`.
+
+```
+git clone https://github.com/rathinamtrainers/training_claude_expert_program_demo.git
+```
+
+### Step 2 — Put the three files you will attach on your desktop
+
+You attach the bundle on its own for the first two runs, and all three from run v2 onwards.
+Having them on the desktop makes each run a drag rather than a hunt.
+
+```
+Copy-Item "<where you cloned it>\lesson_01\data\PA-0412_bundle.md","<where you cloned it>\lesson_01\data\nilgiri_family_health_shield_extract.md","<where you cloned it>\lesson_01\data\kaveri_document_schedule.md" "$env:USERPROFILE\Desktop"
+```
+
+### Step 3 — Read the nurse's check before you run anything
+
+Open `data/nurse_check.md` and read its eight lines. This is what every run is judged
+against, and you decide it **before** the first output, not after.
+
+Judge each run against this sheet, never against the run before it. That rule is the whole
+discipline of the lab: compared with the previous answer, almost anything looks like
+progress.
+
+---
+
+## Every run, without exception
+
+Each run is a **new chat**. Before your first message, check four things:
+
+1. The model reads **Sonnet 5.5** and the effort reads **Medium**. Keep both for every run.
+   A model change is a change too, and only one thing may change per run.
+2. **No project is selected.** A project brings its own instructions and its own knowledge
+   files, and then you are testing those instead of your prompt.
+3. **Memory is off.** Open the **+** menu and look. No tick means off. **Do not click it**
+   — clicking turns it on. With memory on, Claude carries facts from your earlier runs, and
+   a later prompt looks better than it earned.
+4. Leave everything else in that menu alone, **Research** included.
+
+Then: attach the files the run names, paste the prompt file unchanged, send.
+
+**Paste the prompt, never retype it.** A reworded prompt is a second change, and then you
+cannot say which change did what.
+
+```
+Get-Content "<where you cloned it>\lesson_01\prompts\prompt_v0_one_line.txt" -Raw | Set-Clipboard
+```
+
+After every run, do three things: mark the eight lines of the nurse's check, name each
+shortfall in specific words ("never says which documents are missing", not "a bit weak"),
+and write one line in the change log at the foot of `preauth_summary.md` saying what
+happened and whether you keep the change.
+
+---
+
+## Run v0 — one line, nothing else
+
+**Attach:** `data/PA-0412_bundle.md`
+**Paste:** `prompts/prompt_v0_one_line.txt`
+
+Before you press Enter, answer these two for yourself: will it be accurate, and could a
+nurse act on it? Hold your answers, then test them against the sheet rather than against
+your impression.
+
+Read the whole reply before judging it. It will read well. That is the trap.
+
+Then count the questions the nurse would still have to ask, and write the number down. You
+use it again at the end.
+
+## Run v1 — name the reader and her decision
+
+**One change:** the prompt says who reads this, that she is clinically trained, and that she
+decides one thing: forward it, query the hospital, or refer to a doctor.
+
+**Attach:** the bundle only, exactly as in v0.
+**Paste:** `prompts/prompt_v1_reader_and_decision.txt`
+
+Look for two things in particular. The clinical explanation should shrink, because you told
+it she knows the medicine. And there should still be **no policy clause number anywhere**,
+because the policy is still not attached. That absence is the thing to notice: naming the
+reader changed how it writes, and supplied not one fact.
+
+Then look harder, at two lines of the check most people skip. Did it **decide for her**?
+Did it state anything that is **not in the bundle**? Mark what you find honestly, even if
+the run feels like an improvement.
+
+---
+
+*The remaining runs — v2 attaches the facts, v3 replaces "summarise" with numbered tasks,
+v4 adds the rules, v4b is a tempting change that makes it worse, v5 fixes the format — are
+added here as each one is run.*
