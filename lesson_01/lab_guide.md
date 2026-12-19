@@ -31,7 +31,9 @@ rest without editing anything. Put your own clone path in the command.
 ```
 
 The first half saves it for every future terminal, the second half makes this terminal see
-it now. Check it worked before you go on, and expect your clone path back:
+it now. **That is the only time you type a path.** Every command after this reads
+`$env:RTC_DEMO`, and if a terminal has forgotten it there is a one-line recall above each
+command that needs no path. Check it worked before you go on, and expect your clone path back:
 
 ```
 $env:RTC_DEMO
@@ -41,6 +43,13 @@ $env:RTC_DEMO
 
 You attach the bundle alone for the first two runs, and all three from v2 onwards. Having
 them on the desktop makes each run a drag rather than a hunt.
+
+**New terminal?** Run this first. It pulls the path you saved in Step 2 into this terminal,
+and it needs no path typed:
+
+```
+$env:RTC_DEMO = [Environment]::GetEnvironmentVariable("RTC_DEMO","User")
+```
 
 ```
 Copy-Item "$env:RTC_DEMO\lesson_01\data\PA-0412_bundle.md","$env:RTC_DEMO\lesson_01\data\nilgiri_family_health_shield_extract.md","$env:RTC_DEMO\lesson_01\data\kaveri_document_schedule.md" "$env:USERPROFILE\Desktop"
@@ -74,6 +83,13 @@ Then: attach the files the run names, paste the prompt file unchanged, send.
 
 **Paste the prompt, never retype it.** A reworded prompt is a second change, and then you
 cannot say which change did what.
+
+**New terminal?** Run this first. It pulls the path you saved in Step 2 into this terminal,
+and it needs no path typed:
+
+```
+$env:RTC_DEMO = [Environment]::GetEnvironmentVariable("RTC_DEMO","User")
+```
 
 ```
 Get-Content "$env:RTC_DEMO\lesson_01\prompts\prompt_v0_one_line.txt" -Raw | Set-Clipboard
