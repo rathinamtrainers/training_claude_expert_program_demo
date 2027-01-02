@@ -1,6 +1,6 @@
 # Artefact 1: the claims process as it runs today
 
-Draft 0.2, round 1 review applied. Source: `015_project/project.md`. Volumes are Kaveri's, not invented.
+Draft 0.2, round 1 review applied. Source: `../../project/project_brief.md`. Volumes are Kaveri's, not invented.
 
 ![Eleven steps, four of them copying](../images/a01.png)
 

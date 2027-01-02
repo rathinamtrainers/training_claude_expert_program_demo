@@ -66,7 +66,7 @@ read it, argue with it, and sign it.
 
 ## Where the facts come from
 
-Every figure about Kaveri is taken from `015_project/project.md`, which is the client brief
+Every figure about Kaveri is taken from `../project/project_brief.md`, which is the client brief
 for the whole course. Nothing here invents a volume, an SLA or a constraint. Where a
 decision needed a number the brief does not hold, the gap is named in the decision record
 rather than filled with a guess.

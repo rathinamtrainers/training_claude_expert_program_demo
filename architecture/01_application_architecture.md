@@ -18,7 +18,7 @@ specification and the headline table as a summary of it.
 
 **Scope of this document.** Sahaya is built and run entirely on a laptop, in Docker Compose
 and in GitHub Actions, against a seeded stand-in for the claims system, on synthetic data.
-That is the client brief's own boundary (`project.md` section 6). Where this document
+That is the client brief's own boundary (`../project/project_brief.md` section 6). Where this document
 describes a production arrangement it is a **reference design**, argued from data and marked
 as such, never a live environment. Sahaya never changes a claim's state anywhere.
 
